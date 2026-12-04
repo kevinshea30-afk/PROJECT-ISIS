@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Solar Warden issues
+    url: https://github.com/kevinshea30-afk/PROJECT-SOLAR-WARDEN/issues/new/choose
+    about: ESP32 satellite tracker firmware
+  - name: ISS Pi Kiosk issues
+    url: https://github.com/kevinshea30-afk/ISS-Pi-Kiosk/issues/new/choose
+    about: Raspberry Pi ISS live video kiosk
+  - name: PEEPER issues
+    url: https://github.com/kevinshea30-afk/PROJECT-PEEPER/issues/new/choose
+    about: Ubuntu USB diagnostics app
