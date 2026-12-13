@@ -11,13 +11,14 @@ This repository is only the index.
 | **Solar Warden** | Satellite pass and amateur-radio window tracker for the ESP32-3248S035 "Cheap Yellow Display": next visible ISS and Starlink passes, orbit map, radio windows with Doppler-corrected frequencies, pass alerts | ESP32 (PlatformIO, Arduino) | Completed and working | [Repo](https://github.com/kevinshea30-afk/PROJECT-SOLAR-WARDEN) · [Release v1.1](https://github.com/kevinshea30-afk/PROJECT-SOLAR-WARDEN/releases/tag/v1.1) · [Flashing guide](https://github.com/kevinshea30-afk/PROJECT-SOLAR-WARDEN/blob/main/docs/FLASHING.md) |
 | **ISS Pi Kiosk** | A Raspberry Pi Zero 2 W that boots straight into NASA's live ISS video on a 3.5" 480x320 SPI screen: no login, no desktop, self-healing stream | Raspberry Pi OS Lite (Bookworm) | Completed and working | [Repo](https://github.com/kevinshea30-afk/ISS-Pi-Kiosk) · [Install](https://github.com/kevinshea30-afk/ISS-Pi-Kiosk#install) |
 | **PEEPER** | Plain-English, read-only diagnostics for anything you plug into a USB port: phones, ESP32 boards, drives, e-readers, SDR dongles and more. Desktop app and command line | Ubuntu 22.04 / 24.04 | Completed and working | [Repo](https://github.com/kevinshea30-afk/PROJECT-PEEPER) · [Release v1.0.0](https://github.com/kevinshea30-afk/PROJECT-PEEPER/releases/tag/v1.0.0) · [Install guide](https://github.com/kevinshea30-afk/PROJECT-PEEPER/blob/main/INSTALL.md) |
+| **WHISPER** | Encrypted off-grid LoRa messenger, GPS buddy beacon and SOS beacon for two M5Stack Cardputer-Adv units with the Cap LoRa-1262 / LoRa868: keyboard chat with delivery receipts, distance and direction to your partner, a loud SOS alarm, retro green-phosphor terminal UI | ESP32-S3 (PlatformIO, Arduino) | v1.0.0 released, awaiting hardware test | [Repo](https://github.com/kevinshea30-afk/PROJECT-WHISPER) · [Release v1.0.0](https://github.com/kevinshea30-afk/PROJECT-WHISPER/releases/tag/v1.0.0) · [Install guide](https://github.com/kevinshea30-afk/PROJECT-WHISPER/blob/main/INSTALL.md) |
 
 ## About these projects
 
 * **Built to be used.** Each one runs on Kev's own gear; the repositories contain everything needed to build and
   run them yourself, with step-by-step guides written for beginners.
 * **Tested.** Solar Warden's pass maths is checked against the `skyfield` astronomy library; PEEPER's `.deb` is
-  install-tested in fresh Ubuntu 22.04 and 24.04 systems; the kiosk installer has an automated test.
+  install-tested in fresh Ubuntu 22.04 and 24.04 systems; the kiosk installer has an automated test; WHISPER's crypto, radio protocol and parsers run 41 unit tests in CI.
 * **Privacy.** The code is published without any personal data such as Wi-Fi details, locations or device serial numbers.
   Where a project needs your own settings (like Solar Warden's location), they live in a git-ignored local file.
 
